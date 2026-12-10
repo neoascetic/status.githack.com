@@ -65,6 +65,7 @@ fi
 
 curl_exit_code=0
 if [[ ${#curl_args[@]} -gt 0 ]]; then
+  echo "Running healthchecks..."
   curl --variable date="$(date '+%Y-%m-%d %H:%M:%S')" "${curl_args[@]}" || curl_exit_code=$?
 fi
 
